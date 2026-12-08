@@ -221,3 +221,4 @@ Don't use `-AllTemplates` to roll back one template. That parameter removes ever
 - [Configure certificate templates for ML-DSA](configure-ml-dsa-certificate-templates.md)
 - [Configure Certificate Enrollment Web Service for certificate key-based renewal](certificate-enrollment-certificate-key-based-renewal.md)
 - [Certificates security posture assessment in Microsoft Defender for Identity](/defender-for-identity/security-posture-assessments/certificates)
+- [AD CS privilege escalation: ESC1–ESC16 with Certipy](https://en.hackita.it/articoli/adcs-esc1-esc16/) — An independent practical guide to assessing certificate-template, CA-configuration, and certificate-mapping weaknesses with Certipy.
